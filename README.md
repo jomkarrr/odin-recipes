@@ -1,5 +1,5 @@
 # odin-recipes
 ---
 > Last updated: 14 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
